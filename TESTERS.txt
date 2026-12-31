@@ -1,0 +1,97 @@
+SDR SCANNER - FOR TESTERS
+
+Thank you for trying it.
+
+This is a radio scanner for Linux, with a screen like a real radio.
+It uses an RTL-SDR USB dongle. It only receives. It cannot transmit.
+It is by M8MLA. It is free, under the GPL, with no warranty. The full licence is in the file LICENSE.
+
+
+START WITH THE PICTURE
+
+Open SCANNER_GUIDE.png. It shows what every button and knob does.
+It fits on one A4 page, if you want to print it.
+
+
+WHAT YOU NEED
+
+- A PC with Ubuntu, Linux Mint, MX Linux or another Linux that uses
+  apt. There is another version for Windows.
+- An RTL-SDR dongle. Only the NESDR SMArt v5 has been tested. Please
+  try others and say how they do.
+- An aerial, and speakers or headphones.
+
+
+INSTALLING IT
+
+FIRST, bring your system up to date. Do all its updates, then restart
+the PC. If the system is not up to date, the install may fail.
+
+1. Unzip the file.
+2. Open the SDR-Scanner folder.
+3. Double-click Install SDR Scanner.
+4. If it asks to install anything, click YES. You need the internet
+   and the admin password.
+5. Wait for DONE, then click CLOSE.
+6. Unplug the dongle and plug it back in.
+7. Close any other radio program.
+8. Open SDR Scanner from the menu.
+
+If the double-click does nothing, open a terminal in that folder and
+type:
+
+python3 install_pc.py
+
+
+DIGITAL VOICE
+
+DMR, FUSION, D-STAR, dPMR and NXDN need another free program, DSD-FME.
+It is not in this package. If you want them, install it yourself.
+Everything else works without it.
+
+
+WHAT TO TRY
+
+1. Click FM RADIO, then SCAN. It should stop on a station.
+2. Click a band you know is busy near you, then SCAN.
+3. Click SAVE to keep a channel. Click MEMORY to find it again.
+4. If you have DSD-FME, try a digital signal near you.
+
+HOW_IT_WORKS.txt explains every button and knob in more detail.
+
+
+NOT PROVED YET
+
+These have not been heard working on a real signal:
+
+PMR, DMR, FUSION, D-STAR, dPMR, NXDN
+
+If you hear one working, please say so. That helps a lot.
+
+
+HOW TO REPORT
+
+Reply where you got this package. Good news is useful too.
+Copy this and fill it in:
+
+  SDR Scanner version (click the name SDR SCANNER to see it):
+  Linux name and version:
+  PC, and about how old:
+  Dongle:
+  Did it install?
+  How was the sound?
+  What worked:
+  What went wrong:
+  What I clicked just before:
+
+If something went wrong, this helps too. Open a terminal and type:
+
+python3 ~/.local/share/sdr-scanner/scanner.py
+
+Use the scanner until it goes wrong, then close it with its X. Copy
+the lines in the terminal into your report.
+
+
+THE LAW
+
+Rules on what you may listen to differ between countries. Check yours.

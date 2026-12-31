@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Install SDR Scanner
+Comment=Put the SDR Scanner on this PC
+Exec=sh -c 'exec python3 "$(dirname "$1")/install_pc.py"' sh %k
+Terminal=false
+Categories=Utility;
