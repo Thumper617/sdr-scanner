@@ -1,0 +1,128 @@
+SDR SCANNER FOR WINDOWS - FOR TESTERS
+
+Thank you for trying it.
+
+This is a radio scanner for Windows, with a screen like a real radio.
+It uses an RTL-SDR USB dongle. It only receives. It cannot transmit.
+It is by M8MLA. It is free, under the GPL, with no warranty. The full licence is in the file LICENSE.txt.
+
+
+START WITH THE PICTURE
+
+Open SDR Scanner guide in the Start menu. It shows what every button and knob does.
+It fits on one A4 page, if you want to print it.
+Where it says WHEEL, two fingers on a touchpad work too.
+
+
+WHAT YOU NEED
+
+- A 64-bit Windows PC. Only Windows 11 has been tested.
+- An RTL-SDR dongle. Only the NESDR SMArt v5 has been tested. Please
+  try others and say how they do.
+- An aerial, and speakers or headphones.
+
+
+THE DONGLE'S DRIVER, ONCE ONLY
+
+If your dongle already works with SDR#, SDR++ or a program like them,
+skip this part.
+
+1. Plug the dongle in.
+2. Get Zadig, a free program, from https://zadig.akeo.ie and open it.
+3. Pick your dongle in the long box. It may be called NESDR, RTL2838
+   or Bulk-In, Interface (Interface 0).
+   If it is not there, click Options, then List All Devices.
+4. The box to the right of the green arrow must say WinUSB.
+5. Click the big button, Install Driver or Replace Driver.
+6. Wait until it says it was installed.
+
+TAKE CARE: pick only the dongle. Changing the driver of something else,
+such as a mouse or keyboard, stops it working.
+A TV program that used the dongle will not work with this driver.
+
+
+INSTALLING IT
+
+First, let Windows do all its updates, then restart the PC.
+
+1. Double-click SDR-Scanner-Setup. You do not need the admin password.
+2. Click through the pages, then Install.
+3. Close any other radio program.
+4. Open SDR Scanner from the Start menu.
+
+Windows may say "Windows protected your PC". It does that with programs
+it has not seen before. If you are happy to run it, click More info,
+then Run anyway.
+
+If you get a newer one, install it the same way, on top of the old one.
+
+To remove it, open Windows Settings, click Apps, then Installed apps,
+find SDR Scanner and click Uninstall. Your saved channels are kept in
+another folder. To delete those too, press the Windows key and R, type
+%APPDATA% and press Enter, then delete the folder SDR Scanner.
+
+
+DIGITAL VOICE
+
+DMR, FUSION, D-STAR, dPMR and NXDN need another free program, DSD-FME.
+It is not in this package. Everything else works without it.
+
+1. Go to https://github.com/lwvmobile/dsd-fme/releases
+2. Download the file with x86-64-cygwin-portable in its name. The one
+   tested is dsd-fme-x86-64-cygwin-portable-20260715.zip.
+3. Right-click it and click Extract All.
+4. Find the folder dsd-fme-portable in what comes out.
+5. Press the Windows key and R, type
+   %LOCALAPPDATA%\Programs\SDR Scanner
+   and press Enter. The scanner's folder opens.
+6. Move the whole dsd-fme-portable folder in there, beside the
+   SDR Scanner program. It stays there when you update the scanner.
+   If you remove the scanner, delete it yourself.
+
+
+WHAT TO TRY
+
+1. Click FM RADIO, then SCAN. It should stop on a station.
+2. Click a band you know is busy near you, then SCAN.
+3. Click SAVE to keep a channel. Click MEMORY to find it again.
+4. If you have DSD-FME, try a digital signal near you.
+
+HOW_IT_WORKS.txt explains every button and knob in more detail.
+
+
+NOT PROVED YET
+
+These have not been heard working on a real signal:
+
+PMR, DMR, FUSION, D-STAR, dPMR, NXDN
+
+If you hear one working, please say so. That helps a lot.
+
+
+HOW TO REPORT
+
+Reply where you got this package. Good news is useful too.
+Copy this and fill it in:
+
+  SDR Scanner version (click the name SDR SCANNER to see it):
+  Windows version:
+  PC, and about how old:
+  Dongle:
+  Did it install?
+  How was the sound?
+  What worked:
+  What went wrong:
+  Any message on the display:
+  What I clicked just before:
+
+
+THE LAW
+
+Rules on what you may listen to differ between countries. Check yours.
+
+
+THE PROGRAM'S OWN TEXT
+
+It is in the folder source, for anyone who wants to read or change it.
+The dongle's library, rtlsdr.dll, is from
+https://github.com/rtlsdrblog/rtl-sdr-blog

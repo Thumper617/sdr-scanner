@@ -1,0 +1,371 @@
+SDR SCANNER FOR WINDOWS - WHAT IT DOES AND HOW TO USE IT
+Up to 31 December 2026
+
+
+WHAT IT IS
+
+A radio scanner on the PC, with a screen like a real radio.
+It uses a NESDR SMArt v5 USB dongle.
+It only receives. It cannot transmit.
+
+
+SETTING IT UP
+
+Double-click SDR-Scanner-Setup and click through the pages.
+The dongle needs its driver changed once, with a free program called
+Zadig. TESTERS.txt says how.
+
+
+STARTING IT
+
+Close any other radio program first. Only one can use the dongle at
+a time.
+
+Open SDR Scanner from the Windows Start menu.
+
+If the dongle is not plugged in, a message says so. Plug it in and the
+scanner starts by itself. The same if another program was using it.
+If the dongle is pulled out while it runs, put it back and it carries on.
+
+It starts on the last frequency you used.
+To stop it, close the window.
+
+
+WHAT IT CAN HEAR
+
+Band         MHz                    Sound   Steps
+FM RADIO     87.5 to 108            FM      0.1 MHz
+AIR BAND     118 to 137             AM      8.33 kHz
+4 m HAM      70.0 to 70.5           FM      12.5 kHz
+2 m HAM      144 to 146             FM      12.5 kHz
+CB           27.60125 to 27.99125   FM      10 kHz
+PMR          16 channels near 446   FM      12.5 kHz
+dPMR         32 channels near 446   dPMR    6.25 kHz
+70 cm HAM    430 to 440             FM      12.5 kHz
+
+You can also type any frequency from 26.5 to 1766 MHz.
+Those are the limits of the dongle, tested on 27 December 2026.
+
+It can also hear DMR, FUSION, dPMR and D-STAR, digital kinds of voice.
+See below.
+It cannot hear other digital signals, or coded ones.
+
+
+THE DISPLAY
+
+Big number     The frequency. It runs while scanning.
+Name           The band, the CB, PMR or dPMR channel, or your saved name.
+               On FM RADIO, the station's own name if it sends one.
+FM, AM or DMR  The kind of sound in use.
+S meter        Signal strength. A guide only.
+Strip          The signals either side of the dongle's position.
+               Click a bar to go to it.
+               CB, PMR, dPMR and MEMORY show one bar for each channel.
+NR or WI       Narrow or wide. It is above the kind of sound.
+               Click either one to change it.
+               Try WI if a signal sounds poor.
+               On FM RADIO it always says WI 200.
+IGNORED        How many channels you have told it to ignore.
+BUSY light     Green when there is a signal.
+DONGLE light   Green when the dongle is working. Red when it is not.
+
+
+MOVING AND CLOSING IT
+
+To move it, hold the left mouse button on the plain grey case and drag.
+–   Hides it. Click it on the taskbar to bring it back.
+X   Closes it.
+
+Click the name SDR SCANNER to see the version, who made it and the
+licence.
+Click CLOSE to get back.
+
+
+THE KNOBS
+
+Turn them with the mouse wheel.
+
+TUNE      It has two rings. The one under the mouse lights up.
+          Outer: fast. One channel for each click of the wheel.
+          Inner: slow. 100 Hz for each click, for fine tuning.
+          After fine tuning, the outer ring goes back to proper channels.
+          If you fine tune on dPMR, click dPMR to get its channels back.
+VOLUME    How loud it is. Click the knob to turn the sound off.
+          While it is off, the orange line on the knob flashes, and the
+          display says MUTED. Click it again to bring it back.
+SQUELCH   Hides the hiss. Turn it up if it opens on noise.
+          Turn it down for weak signals.
+          It must be above 0 to scan.
+
+
+TYPING A FREQUENCY
+
+Click the number pad, then ENTER. Example: 133.600
+Or use the numbers on the keyboard, along the top or on its number pad,
+and Enter. The scanner must be the window in front. Num Lock must be on
+for the number pad.
+Made a mistake? The ← key takes off the last figure. So does Backspace
+on the keyboard.
+In the air band you can type published channel numbers.
+Example: 118.005 goes to 118.000, which is its true frequency.
+
+
+SCANNING
+
+1. Click a band button.
+2. Click SCAN.
+3. It stops when it finds a signal.
+4. It carries on 2 seconds after the signal ends.
+5. If the signal does not end, it moves on by itself:
+      no voice         after 5 seconds
+      not sure         after 15 seconds
+      a voice          after 3 minutes
+   Then it leaves that signal alone for 10 minutes, or until it ends.
+   DMR and the other digital modes only have the 3 minutes.
+   Radio stations on FM RADIO have their own rule, see there.
+6. Click SCAN again to stop.
+
+HOLD          Stay on this channel, however long. Click again to
+              carry on.
+              It only works while a scan is on.
+SKIP          Quick click: move on.
+              Hold for 1 second: ignore the channel until you close
+              the scanner.
+FAST / SLOW   Shows the speed of the scan now. Click it to change.
+              SLOW is orange. It waits about half a second longer at
+              each place.
+SCAN BLOCKS   Your own pieces of a band to scan. As many as you like.
+              With more than 8, turn the mouse wheel to see the rest.
+              Click + NEW to add one. Type a name, From and To.
+              It also keeps the mode in use, such as FM or AM, and
+              NR or WI. So set those first. The page shows the mode.
+              A block in the air band added from another band is AM.
+              Clicking a block later puts its mode on by itself.
+              Older blocks have no mode: they use the one that is on.
+              Click a line to scan it.
+              Click X to delete one. It asks SURE? Click that too.
+              Click CLOSE to get back to the display.
+              It is orange while the list is open or a block is scanned.
+
+These steady signals stop the scan here. They are not voices.
+Hold SKIP on them:
+  129.600
+  144.000
+  432.007
+
+
+FM RADIO
+
+It plays in mono.
+The station's name takes the place of the words FM RADIO.
+Names are 8 letters at most, so stations shorten them.
+A weak station may show no name. Some change it to send messages.
+If you have saved the station, your own name for it stays.
+Last Heard shows these names too.
+Stations never stop, so SCAN plays each one for about 5 seconds.
+Then it goes up to the next one by itself.
+Click HOLD to stay on a station. Click SKIP to move on sooner.
+They come in order, going up. A weak one may be missed one time
+and found the next.
+After the last one it goes back to the bottom of the band and finds
+them all again.
+SCAN can miss a station very close to a stronger one.
+Turn TUNE to reach it.
+NR / WI, AM, DMR, FUSION, D-STAR and NXDN do nothing on this band.
+
+
+DMR
+
+DMR sounds like a harsh buzz on FM.
+1. Go to the signal. If a scan stopped on it, press HOLD.
+2. Click DMR. It goes orange.
+The voice comes about half a second late.
+If two people talk at once, you hear both.
+The display shows who is talking, in place of the band name.
+Example: ID 2341234  TG 9  SLOT 2  CC 1
+  ID     The caller's DMR number.
+  TG     The talkgroup. On a private call, the number being called.
+  SLOT   Which half of the channel, 1 or 2.
+  CC     The colour code. It works like a CTCSS tone.
+You do not set any of these. The scanner hears them all.
+If both slots are busy it shows whoever started last.
+It goes about 3 seconds after they stop.
+A weak signal breaks up or is silent. It needs about 9 dB.
+NR / WI does nothing on DMR.
+It stays on DMR until you click another. FM voices are silent on it.
+It needs a free program called DSD-FME, in a folder beside the scanner.
+TESTERS.txt says how. The rest of the scanner works without it.
+
+
+FUSION
+
+Fusion is Yaesu's digital voice. It also sounds like a buzz on FM.
+Other names for it: C4FM, YSF, System Fusion and DN.
+1. Go to the signal. If a scan stopped on it, press HOLD.
+2. Click FUSION. It goes orange.
+If a buzz stays silent on FUSION, try DMR. It may be another kind.
+The display shows the callsign of who is talking, in place of the band
+name. It goes about 3 seconds after they stop.
+Extras after the callsign, such as /P or a name, are left off.
+If you tune in halfway through, it should show within about a second.
+On a few signals it may only show at the start and the end.
+The rest is the same as DMR: a weak signal breaks up, NR / WI
+does nothing, it stays on until you click another, and it needs
+DSD-FME.
+
+
+D-STAR
+
+D-STAR is Icom's digital voice for hams. It also sounds like a buzz
+on FM.
+1. Go to the signal. If a scan stopped on it, press HOLD.
+2. Click D-STAR. It goes orange.
+You miss about the first half second each time someone starts talking.
+It must be close to the right frequency, within about 0.5 kHz.
+The display shows the callsign of who is talking, in place of the band
+name. It goes about 3 seconds after they stop.
+On a weak signal the callsign can be wrong.
+If you tune in halfway through, it may not show until the next person
+talks.
+The rest is the same as DMR: a weak signal breaks up, NR / WI
+does nothing, it stays on until you click another, and it needs
+DSD-FME.
+
+
+dPMR
+
+dPMR is a digital kind of walkie-talkie. It has its own 32 channels.
+They are not the PMR ones.
+1. Click dPMR. It goes orange, and goes to dPMR channel 1.
+2. Click SCAN to scan the 32 channels, or turn TUNE.
+The channels sit very close to the PMR ones. So the scan may stop on
+an ordinary FM walkie-talkie, and be silent. Click SKIP.
+Click PMR to go back to the 16 PMR channels. The sound goes to FM.
+To try dPMR on another frequency, click dPMR first, then type it.
+It does not show who is talking yet.
+Scrambled voices stay silent, apart from a short blip at the start.
+The voice may drop out for a second or two on a weak signal.
+The rest is the same as DMR: a weak signal breaks up, NR / WI
+does nothing, it stays on until you click another, and it needs
+DSD-FME.
+
+
+NXDN
+
+NXDN is a digital voice used by business radios and some hams. It
+also sounds like a buzz on FM. There are two kinds, so two buttons.
+  NXDN 6    The narrow kind, 6.25 kHz.
+  NXDN 12   The wider kind, 12.5 kHz.
+1. Go to the signal. If a scan stopped on it, press HOLD.
+2. Click NXDN 6. It goes orange.
+3. If it stays silent, click NXDN 12.
+It does not show who is talking yet.
+Scrambled voices go silent, apart from a short burst at the start.
+The rest is the same as DMR: a weak signal breaks up, NR / WI
+does nothing, it stays on until you click another, and it needs
+DSD-FME.
+
+
+SAVING CHANNELS
+
+SAVE          Click it, type a name, then press Enter.
+              On a saved channel it changes the name.
+MEMORY        Opens a list of your saved channels.
+              Click a line to go to that channel.
+              Click X to delete one. It asks SURE? Click that too.
+              Turn the mouse wheel if there are more than 8.
+              Click CLOSE to get back to the display.
+              Then click SCAN to scan only those channels.
+              FM and AM channels can be mixed.
+              Each channel keeps the mode in use when you
+              SAVE it, such as DMR, and NR or WI. With MEMORY on, it
+              goes on by itself, also in a scan. Your own choice comes
+              back when you leave MEMORY.
+              Older channels have no mode: they use the one you chose.
+              To give one a mode, go to it, click the mode, then SAVE
+              it again.
+
+
+OTHER BUTTONS
+
+FM, AM, DMR, D-STAR, FUSION, dPMR, NXDN 6, NXDN 12
+              The kind of sound. The one in use is orange. It stays
+              in until you click another, also when you change band.
+              AIR BAND goes to AM and FM RADIO goes to FM by themselves.
+              Your own choice comes back when you leave them.
+              dPMR also goes to its own channels.
+              The scanner opens on FM, or AM in the air band, or dPMR
+              if you closed it on a dPMR channel.
+CB            Goes to channel 1 of the 40 UK CB channels, always on FM.
+              Click SCAN to go round them, or turn TUNE.
+              Channel 14 is for calling, 19 for mobiles, and 9 for
+              emergencies. The EU channels are not included.
+              CB is far below the other bands, so the aerial matters.
+LAST HEARD    The last 50 signals, with the time, the frequency
+              and how long they lasted. Five show at once. Put the
+              mouse over the list and turn the wheel to see older ones.
+              While you look at older ones, new signals do not move them.
+              Wheel back to the top to see the newest.
+              Click a line to go back to it.
+
+
+THE HEARD LIST FILE
+
+Every frequency heard is also kept in a file. It is in your
+Documents folder, called "SDR Scanner heard list.csv".
+Double-click it and it opens as a spreadsheet.
+No spreadsheet program on the PC? Open it with Notepad, or install a
+free one, such as LibreOffice.
+
+Each frequency has one line: the band, the name, the mode, when it
+was first and last heard, and how many times.
+The Sound column says VOICE if a voice was heard there at any time.
+NO VOICE is hiss, a whistle or an empty signal. TOO SHORT is less
+than about 2 seconds. It is a good guess, not certain: data sent
+in bursts may show as VOICE. FM RADIO and digital are left blank.
+It is written when the signal ends.
+With SQUELCH at 0 nothing goes in.
+You can delete lines or add your own notes column. Save it as CSV,
+and close it before you scan again, or new lines can be lost.
+Delete the file to start a new list.
+
+
+WHAT IT REMEMBERS WHEN CLOSED
+
+Saved channels, scan blocks, volume, squelch and last frequency.
+
+It forgets the Last Heard list on the front (the file is kept), ignored channels, FAST / SLOW,
+NR / WI and the FM, AM or DMR button.
+
+
+HOW IT WORKS INSIDE
+
+1. The dongle sends the PC about 2 MHz of radio at once.
+2. The PC measures every channel in that piece together.
+3. If one is strong enough, it stops there.
+4. If not, it moves the dongle to the next piece.
+5. The PC turns the signal into sound for the speakers.
+
+So the running number shows some of the channels being checked.
+It is really checking all of them in that piece together.
+
+One pass of the air band takes about 2 seconds at top speed.
+
+
+GOOD TO KNOW
+
+A transmitter very close by can overload the dongle.
+You then see extra tall bars that are not real signals.
+
+
+NOT PROVED YET
+
+PMR: works on a real recording, not heard live yet.
+DMR: works on real recordings, not heard live yet.
+Fusion: works on real recordings, not heard live yet.
+D-STAR: works on real recordings, not heard live yet.
+
+
+STILL TO COME
+
+Scanning that spots DMR by itself.
